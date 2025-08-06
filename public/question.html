@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara Menggunakan Aplikasi</title>
+    <style>
+        /* Reset dan Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #495057;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ffcc00, #ffb84d);
+            color: white;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            padding: 20px 0;
+        }
+
+        nav {
+            background-color: #ffcc00;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #fff;
+            color: #ffcc00;
+        }
+
+        main {
+            flex: 1;
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background-color: #333;
+            color: #f8f9fa;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cara Menggunakan Aplikasi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="info.html">Informasi</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Panduan Menggunakan Aplikasi</h2>
+        <ol>
+            <li>Unggah file JSON xtUML menggunakan tombol "Choose File".</li>
+            <li>Setelah diunggah, konten file akan muncul di area teks.</li>
+            <li>Klik "Generate Python" untuk memulai konversi ke kode Python.</li>
+            <li>Hasil akan ditampilkan di area output dan dapat diunduh atau disalin.</li>
+        </ol>
+    </main>
+    <footer>
+        <p>&copy;2024 xtUML to Python. Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>
